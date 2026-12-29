@@ -71,11 +71,13 @@ The program uses a 20 cm distance threshold when checking whether forward or tur
 
 ### 4. LED Lighting System
 Three LEDs (red, green and blue) display a repeating lighting sequence.
+
 The sequence consists of:
 - Red LED ON
 - Green LED ON
 - Blue LED ON
 - All three LEDs ON
+
 Each lighting step lasts 250 milliseconds before moving to the next step.
 
 ## Project Photographs
